@@ -207,28 +207,28 @@ svg {
 }
 
 /* ==========================================================================
-   Geometric Particle Cursor Spawner (Theme Reactive)
+   Geometric Particle Cursor Spawner (Theme Reactive - High Visibility)
    ========================================================================== */
 .cursor-dot {
   pointer-events: none;
   position: fixed;
   top: 0;
   left: 0;
-  width: 5px;
-  height: 5px;
+  width: 7px;
+  height: 7px;
   border-radius: 50%;
   z-index: 10000;
   opacity: 0;
-  background-color: var(--accent-primary);
+  background-color: #6F452A;
   transform: translate(-50%, -50%);
-  box-shadow: 0 0 6px rgba(156, 102, 68, 0.45);
+  box-shadow: 0 0 8px rgba(111, 69, 42, 0.6);
   transition: opacity 0.25s ease;
   will-change: transform;
 }
 
 [data-theme="dark"] .cursor-dot {
-  background-color: #E6CCB2;
-  box-shadow: 0 0 8px rgba(230, 204, 178, 0.8), 0 0 16px rgba(221, 184, 146, 0.4);
+  background-color: #F7E3D0;
+  box-shadow: 0 0 10px rgba(247, 227, 208, 0.9), 0 0 20px rgba(221, 184, 146, 0.6);
 }
 
 /* Base Geometric Particle Container */
@@ -239,112 +239,124 @@ svg {
   left: 0;
   z-index: 9998;
   will-change: transform, opacity;
-  animation: particleFadeOut 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  animation: particleFadeOut 0.95s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
 
 @keyframes particleFadeOut {
   0% {
-    opacity: 0.9;
+    opacity: 1;
     transform: translate(var(--tx, 0px), var(--ty, 0px)) scale(1) rotate(0deg);
   }
   100% {
     opacity: 0;
-    transform: translate(calc(var(--tx, 0px) + var(--drift-x, 0px)), calc(var(--ty, 0px) + var(--drift-y, 0px))) scale(0.2) rotate(var(--rot, 90deg));
+    transform: translate(calc(var(--tx, 0px) + var(--drift-x, 0px)), calc(var(--ty, 0px) + var(--drift-y, 0px))) scale(0.35) rotate(var(--rot, 90deg));
   }
 }
 
-/* --- Geometry Types (Small, Minimal Shapes) --- */
+/* --- Geometry Types (Bigger & High-Contrast Bold Theme Shapes) --- */
 
 /* 1. Square: Technical code node */
 .cursor-particle.shape-square {
-  width: 7px;
-  height: 7px;
-  border: 1px solid var(--accent-primary);
-  background: rgba(156, 102, 68, 0.12);
+  width: 14px;
+  height: 14px;
+  border: 2px solid #5C3822;
+  background: rgba(92, 56, 34, 0.22);
+  border-radius: 2px;
+  box-shadow: 0 2px 6px rgba(92, 56, 34, 0.25);
 }
 
 [data-theme="dark"] .cursor-particle.shape-square {
-  border-color: rgba(221, 184, 146, 0.7);
-  background: rgba(221, 184, 146, 0.15);
-  box-shadow: 0 0 8px rgba(221, 184, 146, 0.35);
+  border: 2px solid #E6CCB2;
+  background: rgba(230, 204, 178, 0.25);
+  box-shadow: 0 0 12px rgba(230, 204, 178, 0.65);
 }
 
 /* 2. Diamond: Rotated rhombus */
 .cursor-particle.shape-diamond {
-  width: 6px;
-  height: 6px;
-  border: 1px solid var(--accent-secondary);
-  background: rgba(176, 137, 104, 0.18);
+  width: 13px;
+  height: 13px;
+  border: 2px solid #7F4F24;
+  background: rgba(127, 79, 36, 0.24);
   transform: rotate(45deg);
+  border-radius: 2px;
+  box-shadow: 0 2px 6px rgba(127, 79, 36, 0.25);
 }
 
 [data-theme="dark"] .cursor-particle.shape-diamond {
-  border-color: rgba(230, 204, 178, 0.8);
-  background: rgba(230, 204, 178, 0.2);
-  box-shadow: 0 0 8px rgba(230, 204, 178, 0.4);
+  border: 2px solid #DDB892;
+  background: rgba(221, 184, 146, 0.3);
+  box-shadow: 0 0 12px rgba(221, 184, 146, 0.7);
 }
 
 /* 3. Circle: Blueprint orbital node */
 .cursor-particle.shape-circle {
-  width: 6px;
-  height: 6px;
+  width: 14px;
+  height: 14px;
   border-radius: 50%;
-  border: 1px solid var(--accent-primary);
-  background: transparent;
+  border: 2px solid #5C3822;
+  background: rgba(92, 56, 34, 0.18);
+  box-shadow: 0 2px 6px rgba(92, 56, 34, 0.2);
 }
 
 [data-theme="dark"] .cursor-particle.shape-circle {
-  border-color: rgba(221, 184, 146, 0.75);
-  box-shadow: 0 0 6px rgba(221, 184, 146, 0.3);
+  border: 2px solid #F3DFC1;
+  background: rgba(243, 223, 193, 0.22);
+  box-shadow: 0 0 12px rgba(243, 223, 193, 0.65);
 }
 
 /* 4. Triangle: Equilateral delta polygon */
 .cursor-particle.shape-triangle {
   width: 0;
   height: 0;
-  border-left: 4px solid transparent;
-  border-right: 4px solid transparent;
-  border-bottom: 7px solid var(--accent-primary);
+  border-left: 8px solid transparent;
+  border-right: 8px solid transparent;
+  border-bottom: 14px solid #5C3822;
   background: transparent;
+  filter: drop-shadow(0 2px 4px rgba(92, 56, 34, 0.3));
 }
 
 [data-theme="dark"] .cursor-particle.shape-triangle {
-  border-bottom-color: rgba(221, 184, 146, 0.85);
-  filter: drop-shadow(0 0 5px rgba(221, 184, 146, 0.4));
+  border-bottom-color: #E6CCB2;
+  filter: drop-shadow(0 0 8px rgba(230, 204, 178, 0.8));
 }
 
 /* 5. Cross / Plus: Mathematical algorithmic sign */
 .cursor-particle.shape-cross {
-  width: 7px;
-  height: 7px;
+  width: 15px;
+  height: 15px;
   position: relative;
+  filter: drop-shadow(0 2px 4px rgba(92, 56, 34, 0.25));
 }
 
 .cursor-particle.shape-cross::before,
 .cursor-particle.shape-cross::after {
   content: "";
   position: absolute;
-  background: var(--accent-primary);
+  background: #5C3822;
+  border-radius: 1px;
 }
 
 .cursor-particle.shape-cross::before {
-  top: 3px;
+  top: 6px;
   left: 0;
-  width: 7px;
-  height: 1.5px;
+  width: 15px;
+  height: 3px;
 }
 
 .cursor-particle.shape-cross::after {
   top: 0;
-  left: 3px;
-  width: 1.5px;
-  height: 7px;
+  left: 6px;
+  width: 3px;
+  height: 15px;
+}
+
+[data-theme="dark"] .cursor-particle.shape-cross {
+  filter: drop-shadow(0 0 8px rgba(230, 204, 178, 0.75));
 }
 
 [data-theme="dark"] .cursor-particle.shape-cross::before,
 [data-theme="dark"] .cursor-particle.shape-cross::after {
-  background: #E6CCB2;
-  box-shadow: 0 0 6px rgba(230, 204, 178, 0.6);
+  background: #F7E3D0;
 }
 
 /* Hide on touch devices without a pointer */
