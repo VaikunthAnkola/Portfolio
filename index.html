@@ -1,0 +1,1345 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vaikunth Ankola | FullStack Developer &amp; Competitive Programmer</title>
+  <meta name="description"
+    content="Portfolio of Vaikunth Ankola — FullStack Developer and Competitive Programmer, first-year B.Tech CSE (AI/ML) student. Open-source contributor and software builder.">
+  <meta name="author" content="Vaikunth Ankola">
+  <meta property="og:title" content="Vaikunth Ankola | FullStack Developer &amp; Competitive Programmer">
+  <meta property="og:description"
+    content="FullStack developer and competitive programmer. Open-source contributor and B.Tech CSE (AI/ML) student.">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Custom Minimal Cursor Elements -->
+  <div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursor-ring" aria-hidden="true"></div>
+
+  <!-- Reading progress bar -->
+  <div id="reading-progress" class="reading-progress" aria-hidden="true"></div>
+
+  <!-- Pure HTML/CSS Theme Toggle Controller (synced with JS) -->
+  <input type="checkbox" id="theme-checkbox" class="theme-checkbox" aria-label="Toggle Light and Dark Mode" checked>
+
+  <div class="page-wrapper">
+    <!-- ===== STICKY NAV ===== -->
+    <header class="site-header" id="site-header" role="banner">
+      <div class="container nav-container">
+        <a href="#hero" class="brand-logo" id="nav-brand">
+          <span class="logo-badge">VA</span>
+          <div class="brand-text">
+            <span class="brand-name">Vaikunth Ankola</span>
+            <span class="brand-role">FullStack Developer</span>
+          </div>
+        </a>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false"
+          aria-controls="primary-nav">
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+
+        <!-- Navigation Links -->
+        <nav id="primary-nav" class="nav-menu" aria-label="Primary navigation">
+          <a href="#about" class="nav-link">About</a>
+          <a href="#skills" class="nav-link">Skills</a>
+          <a href="#engineering" class="nav-link">Open Source</a>
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#education" class="nav-link">Education</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+          <!-- Theme Switcher with Sun/Moon Icons -->
+          <label for="theme-checkbox" class="theme-switch-label" title="Toggle Light/Dark Theme" id="theme-toggle-btn">
+            <span class="switch-icon switch-icon-sun">☀️</span>
+            <span class="theme-switch-slider"></span>
+            <span class="switch-icon switch-icon-moon">🌙</span>
+          </label>
+          <a href="#contact" class="btn btn-connect" id="nav-cta-btn">Connect</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <main id="main-content">
+
+      <!-- ===== HERO SECTION (MATCHING SCREENSHOT) ===== -->
+      <section class="hero-section" id="hero" aria-label="Introduction">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <div class="status-pill" id="hero-status">
+              <span class="status-dot"></span>
+              <span>Available for FullStack Developer Roles</span>
+            </div>
+
+            <h1 class="hero-title">
+              Hi, I'm<br>
+              <span class="hero-title-accent">Vaikunth Ankola</span>
+            </h1>
+
+            <div class="hero-role-bar">
+              <span class="code-bracket">&lt;</span>
+              <span>FullStack Developer &amp; Competitive Programmer</span>
+              <span class="code-bracket">/&gt;</span>
+            </div>
+
+            <p class="hero-description">
+              Passionate about building scalable full-stack applications, robust architectures, and high-performance
+              backends. Active competitive programmer with a strong foundation in data structures, algorithmic
+              complexity, and efficient problem solving.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#about" class="btn btn-primary" id="hero-btn-about">
+                <span>Explore About Me</span>
+                <span>↓</span>
+              </a>
+              <a href="#skills" class="btn btn-secondary" id="hero-btn-work">
+                <span>View Engineering</span>
+                <span>⚡</span>
+              </a>
+            </div>
+
+            <div class="hero-stats">
+              <div class="stat-item">
+                <span class="stat-value">Full-Stack</span>
+                <span class="stat-label">End-to-End Systems</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-value">DSA &amp; ICPC</span>
+                <span class="stat-label">Algorithmic Problem Solving</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-value">100%</span>
+                <span class="stat-label">Curiosity &amp; Growth</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Visualizer: Profile Card (Matching Image) -->
+          <div class="hero-visual-wrapper">
+            <div class="hero-profile-card">
+              <div class="profile-card-top-bar"></div>
+
+              <!-- Avatar Wrapper -->
+              <div class="profile-avatar-wrapper">
+                <div class="profile-avatar-circle" id="hero-avatar-box">
+                  <img src="assets/profile.jpg" alt="Vaikunth Ankola" class="profile-avatar-img" width="120"
+                    height="120">
+                </div>
+              </div>
+
+              <!-- Profile Identity -->
+              <div class="profile-identity">
+                <h3 class="profile-name">Vaikunth Ankola</h3>
+                <p class="profile-tagline">Undergraduate Software &amp; AI Developer</p>
+              </div>
+
+              <div class="profile-card-divider"></div>
+
+              <!-- Profile Details Key-Value List -->
+              <div class="profile-details-table">
+                <div class="profile-detail-row">
+                  <span class="profile-label">Degree:</span>
+                  <span class="profile-value">B.Tech CSE (AI/ML)</span>
+                </div>
+                <div class="profile-detail-row">
+                  <span class="profile-label">GitHub Account:</span>
+                  <a href="https://github.com/VaikunthAnkola" target="_blank" rel="noopener noreferrer"
+                    class="profile-github-link">@VaikunthAnkola</a>
+                </div>
+                <div class="profile-detail-row">
+                  <span class="profile-label">Target Roles:</span>
+                  <span class="profile-value">Software Engineer / AI Systems</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== 01 ABOUT SECTION (MATCHING SCREENSHOT) ===== -->
+      <section class="section-wrapper" id="about">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-tag">ENGINEERING PROFILE</span>
+            <h2 class="section-title">About Myself</h2>
+            <p class="section-description">
+              Dedicated to designing reliable software architectures, crafting clean modular code, and turning complex
+              computational challenges into elegant solutions.
+            </p>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-card-main">
+              <h3 class="about-intro-heading">Hello, I'm Vaikunth Ankola</h3>
+
+              <p class="about-text">
+                I am a first-year B.Tech student specializing in Computer Science and Engineering with Artificial
+                Intelligence and Machine Learning (CSE-AIML). I am passionate about full-stack software development,
+                competitive programming, and developing scalable technical solutions. I actively practice advanced data
+                structures and algorithms to solve complex problem sets and compete in programming challenges like ICPC,
+                while engineering end-to-end web applications. My professional objective is to deepen my algorithmic and
+                engineering foundation, gain practical experience through projects and internships, and excel as a
+                versatile full-stack software engineer.
+              </p>
+
+              <p class="about-text">
+                Outside of competitive coding, I enjoy exploring emerging backend frameworks, system design patterns,
+                distributed architectures, and crafting intuitive, accessible user interfaces.
+              </p>
+
+              <div class="about-signature">
+                <div>
+                  <div class="signature-name">Vaikunth Ankola</div>
+                  <div class="signature-title">FullStack Developer &amp; Competitive Programmer</div>
+                </div>
+                <div class="tech-tags">
+                  <span class="tech-tag">FullStack Development</span>
+                  <span class="tech-tag">Competitive Programming</span>
+                  <span class="tech-tag">Data Structures &amp; Algorithms</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== 02 SKILLS & TECH STACK (BETWEEN ABOUT & ENGINEERING) ===== -->
+      <section class="section-wrapper" id="skills"
+        style="background-color: var(--bg-secondary); border-top: 1px solid var(--border-light); border-bottom: 1px solid var(--border-light);">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-tag">CAPABILITIES &amp; TECH STACK</span>
+            <h2 class="section-title">Technical Skills &amp; Stack</h2>
+            <p class="section-description">
+              Foundational programming languages, core computer science concepts, and modern development tools.
+            </p>
+          </div>
+
+          <!-- Large Interactive Skills Box with Navigation Tabs -->
+          <div class="skills-tab-card">
+            <!-- Top Navigation Tabs (All 4 on one single line) -->
+            <div class="skills-tabs-nav" role="tablist" aria-label="Skills and Tech Stack Tabs">
+              <button type="button" class="skills-tab-btn is-active" role="tab" id="tab-btn-languages"
+                data-tab="tab-panel-languages" aria-selected="true" aria-controls="tab-panel-languages" tabindex="0">
+                <span class="tab-btn-icon" aria-hidden="true">💻</span>
+                <span class="tab-btn-label">Programming Languages</span>
+              </button>
+              <button type="button" class="skills-tab-btn" role="tab" id="tab-btn-frameworks"
+                data-tab="tab-panel-frameworks" aria-selected="false" aria-controls="tab-panel-frameworks"
+                tabindex="-1">
+                <span class="tab-btn-icon" aria-hidden="true">🧩</span>
+                <span class="tab-btn-label">Frameworks &amp; Concepts</span>
+              </button>
+              <button type="button" class="skills-tab-btn" role="tab" id="tab-btn-tools" data-tab="tab-panel-tools"
+                aria-selected="false" aria-controls="tab-panel-tools" tabindex="-1">
+                <span class="tab-btn-icon" aria-hidden="true">🛠️</span>
+                <span class="tab-btn-label">Development Tools</span>
+              </button>
+              <button type="button" class="skills-tab-btn" role="tab" id="tab-btn-cp" data-tab="tab-panel-cp"
+                aria-selected="false" aria-controls="tab-panel-cp" tabindex="-1">
+                <span class="tab-btn-icon" aria-hidden="true">🏆</span>
+                <span class="tab-btn-label">Competitive Programming</span>
+              </button>
+            </div>
+
+            <!-- Tab Content 1: Programming Languages (Active by default) -->
+            <div class="skills-tab-panel is-active" id="tab-panel-languages" role="tabpanel"
+              aria-labelledby="tab-btn-languages">
+              <div class="languages-grid">
+                <div class="skill-point-card">
+                  <div class="point-header">
+                    <span class="point-bullet">›</span>
+                    <span class="point-badge">Python</span>
+                  </div>
+                  <p class="point-desc">A versatile programming language used for writing clean code, solving problem
+                    sets, and automating everyday tasks.</p>
+                </div>
+                <div class="skill-point-card">
+                  <div class="point-header">
+                    <span class="point-bullet">›</span>
+                    <span class="point-badge">HTML5</span>
+                  </div>
+                  <p class="point-desc">The foundation of the web, used to structure pages, layout content, and create
+                    clean websites.</p>
+                </div>
+                <div class="skill-point-card">
+                  <div class="point-header">
+                    <span class="point-bullet">›</span>
+                    <span class="point-badge">Go</span>
+                  </div>
+                  <p class="point-desc">A fast, modern programming language built for high efficiency, simple syntax,
+                    and reliable systems.</p>
+                </div>
+                <div class="skill-point-card">
+                  <div class="point-header">
+                    <span class="point-bullet">›</span>
+                    <span class="point-badge">TypeScript</span>
+                  </div>
+                  <p class="point-desc">A typed programming language that builds on JavaScript, helping catch errors
+                    early and write reliable code.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tab Content 2: Frameworks & Concepts (Hidden by default) -->
+            <div class="skills-tab-panel" id="tab-panel-frameworks" role="tabpanel"
+              aria-labelledby="tab-btn-frameworks">
+              <div class="concepts-grid">
+                <div class="concept-point-card">
+                  <span class="concept-point-bullet">›</span>
+                  <span class="concept-point-name">Variables, Data Types and Type Casting</span>
+                </div>
+                <div class="concept-point-card">
+                  <span class="concept-point-bullet">›</span>
+                  <span class="concept-point-name">Input Taking and Operators</span>
+                </div>
+                <div class="concept-point-card">
+                  <span class="concept-point-bullet">›</span>
+                  <span class="concept-point-name">If-Else Statements</span>
+                </div>
+                <div class="concept-point-card">
+                  <span class="concept-point-bullet">›</span>
+                  <span class="concept-point-name">If-Elif-Else Ladder</span>
+                </div>
+                <div class="concept-point-card">
+                  <span class="concept-point-bullet">›</span>
+                  <span class="concept-point-name">Nested If-Else</span>
+                </div>
+                <div class="concept-point-card">
+                  <span class="concept-point-bullet">›</span>
+                  <span class="concept-point-name">Functions</span>
+                </div>
+                <div class="concept-point-card">
+                  <span class="concept-point-bullet">›</span>
+                  <span class="concept-point-name">Functions with If-Else</span>
+                </div>
+                <div class="concept-point-card">
+                  <span class="concept-point-bullet">›</span>
+                  <span class="concept-point-name">Logical Operators</span>
+                </div>
+                <div class="concept-point-card">
+                  <span class="concept-point-bullet">›</span>
+                  <span class="concept-point-name">Function Calling Itself</span>
+                </div>
+                <div class="concept-point-card">
+                  <span class="concept-point-bullet">›</span>
+                  <span class="concept-point-name">For loop</span>
+                </div>
+                <div class="concept-point-card">
+                  <span class="concept-point-bullet">›</span>
+                  <span class="concept-point-name">while loop</span>
+                </div>
+                <div class="concept-point-card">
+                  <span class="concept-point-bullet">›</span>
+                  <span class="concept-point-name">Nested loop</span>
+                </div>
+                <div class="concept-point-card">
+                  <span class="concept-point-bullet">›</span>
+                  <span class="concept-point-name">Pattern Printing</span>
+                </div>
+                <div class="concept-point-card">
+                  <span class="concept-point-bullet">›</span>
+                  <span class="concept-point-name">Recursion</span>
+                </div>
+                <div class="concept-point-card">
+                  <span class="concept-point-bullet">›</span>
+                  <span class="concept-point-name">List</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tab Content 3: Development Tools (Hidden by default) -->
+            <div class="skills-tab-panel" id="tab-panel-tools" role="tabpanel" aria-labelledby="tab-btn-tools">
+              <div class="tools-grid">
+                <div class="skill-point-card">
+                  <div class="point-header">
+                    <span class="point-bullet">›</span>
+                    <span class="point-badge">Git</span>
+                  </div>
+                  <p class="point-desc">A version control system used to track changes, manage branches, and collaborate
+                    on code.</p>
+                </div>
+                <div class="skill-point-card">
+                  <div class="point-header">
+                    <span class="point-bullet">›</span>
+                    <span class="point-badge">GitHub</span>
+                  </div>
+                  <p class="point-desc">A cloud platform for hosting repositories, managing pull requests, and
+                    open-source teamwork.</p>
+                </div>
+                <div class="skill-point-card">
+                  <div class="point-header">
+                    <span class="point-bullet">›</span>
+                    <span class="point-badge">VS Code</span>
+                  </div>
+                  <p class="point-desc">A lightweight code editor used for writing, testing, debugging programs, and
+                    running terminals.</p>
+                </div>
+                <div class="skill-point-card">
+                  <div class="point-header">
+                    <span class="point-bullet">›</span>
+                    <span class="point-badge">Chrome DevTools</span>
+                  </div>
+                  <p class="point-desc">In-browser tools used to inspect page layouts, debug front-end code, and test
+                    responsive designs.</p>
+                </div>
+                <div class="skill-point-card">
+                  <div class="point-header">
+                    <span class="point-bullet">›</span>
+                    <span class="point-badge">Antigravity IDE</span>
+                  </div>
+                  <p class="point-desc">An AI-powered development workspace used for smart code editing, project
+                    structuring, and workflow automation.</p>
+                </div>
+                <div class="skill-point-card">
+                  <div class="point-header">
+                    <span class="point-bullet">›</span>
+                    <span class="point-badge">Terminal</span>
+                  </div>
+                  <p class="point-desc">A command-line interface used to run shell scripts, navigate system directories,
+                    and execute programs.</p>
+                </div>
+                <div class="skill-point-card">
+                  <div class="point-header">
+                    <span class="point-bullet">›</span>
+                    <span class="point-badge">Canva</span>
+                  </div>
+                  <p class="point-desc">A visual design platform used to create project diagrams, UI presentation
+                    slides, and clean graphics.</p>
+                </div>
+                <div class="skill-point-card">
+                  <div class="point-header">
+                    <span class="point-bullet">›</span>
+                    <span class="point-badge">Vercel</span>
+                  </div>
+                  <p class="point-desc">A cloud platform for static sites and frontend frameworks, providing automated deployments, preview environments, and global edge hosting.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tab Content 4: Competitive Programming (Hidden by default) -->
+            <div class="skills-tab-panel" id="tab-panel-cp" role="tabpanel" aria-labelledby="tab-btn-cp">
+              <div class="cp-grid">
+                <div class="skill-point-card cp-card">
+                  <div class="point-header">
+                    <span class="point-bullet">›</span>
+                    <span class="point-badge">Codeforces</span>
+                  </div>
+                  <p class="point-desc">A leading global competitive programming platform hosting regular timed
+                    contests, complex algorithmic rounds, and an international community of problem solvers.</p>
+                  <a href="https://codeforces.com/profile/Vaikunth_06" target="_blank" rel="noopener noreferrer"
+                    class="btn-project-view" style="margin-top: 0.75rem; width: fit-content;">
+                    <span>View Codeforces Profile</span>
+                    <span>↗</span>
+                  </a>
+                </div>
+                <div class="skill-point-card cp-card">
+                  <div class="point-header">
+                    <span class="point-bullet">›</span>
+                    <span class="point-badge">Leetcode</span>
+                  </div>
+                  <p class="point-desc">A premier technical coding platform featuring comprehensive problem sets in data
+                    structures, algorithms, and system problem-solving patterns.</p>
+                  <a href="https://leetcode.com/u/Vaikunth_06/" target="_blank" rel="noopener noreferrer"
+                    class="btn-project-view" style="margin-top: 0.75rem; width: fit-content;">
+                    <span>View Leetcode Profile</span>
+                    <span>↗</span>
+                  </a>
+                </div>
+                <div class="skill-point-card cp-card">
+                  <div class="point-header">
+                    <span class="point-bullet">›</span>
+                    <span class="point-badge">CodeChef</span>
+                  </div>
+                  <p class="point-desc">A competitive programming platform known for long challenges, cook-offs, and a
+                    global community focused on algorithmic problem solving.</p>
+                  <a href="https://www.codechef.com/users/vaikunth_06" target="_blank" rel="noopener noreferrer"
+                    class="btn-project-view" style="margin-top: 0.75rem; width: fit-content;">
+                    <span>View CodeChef Profile</span>
+                    <span>↗</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+          </div> <!-- /.skills-tab-card -->
+        </div>
+      </section>
+
+      <!-- ===== 03 OPEN SOURCE CONTRIBUTIONS ===== -->
+      <section class="section-wrapper" id="engineering">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-tag">OPEN SOURCE WORK</span>
+            <h2 class="section-title">Open-Source Contributions</h2>
+            <p class="section-description">
+              Hands-on contributions to Microsoft's AI-For-Beginners curriculum through the S-AI-Projects repository,
+              completing 10 assigned open-source engineering tasks across computer vision, natural language processing,
+              neural networks, and reinforcement learning.
+            </p>
+          </div>
+
+          <div class="oss-grid">
+            <!-- Main Contributions Card -->
+            <div class="oss-card-main">
+              <div class="oss-card-main-accent"></div>
+
+              <div class="showcase-header-row">
+                <div class="showcase-icon-box" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="18" cy="18" r="3"></circle>
+                    <circle cx="6" cy="6" r="3"></circle>
+                    <path d="M13 6h3a2 2 0 0 1 2 2v7"></path>
+                    <line x1="6" y1="9" x2="6" y2="21"></line>
+                  </svg>
+                </div>
+                <a href="https://github.com/S-AI-Projects/AI-For-Beginners" target="_blank" rel="noopener noreferrer"
+                  class="repo-badge-link" title="Open AI-For-Beginners repository in GitHub">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path
+                      d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+                  </svg>
+                  <span>S-AI-Projects/AI-For-Beginners</span>
+                  <span class="external-arrow">↗</span>
+                </a>
+              </div>
+
+              <h3 class="showcase-card-title">S-AI Projects/AI-For-Beginners</h3>
+              <p class="showcase-card-desc">
+                Contributed to Microsoft's AI-For-Beginners open-source curriculum through the S-AI-Projects repository
+                by completing 10 assigned open-source engineering tasks. My work focused on implementing practical
+                Python examples for core AI and machine learning concepts, creating applied learning exercises,
+                authoring automated unit tests with comprehensive edge-case handling, improving lesson documentation
+                with beginner-friendly explanations, and validating expected outputs through reproducible failure and
+                recovery scenarios.
+              </p>
+
+              <!-- PR Count Tag -->
+              <div class="pr-count-bar">
+                <span class="pr-count-label">My Contributions — 10 Pull Requests</span>
+                <span class="scroll-hint-pill">All 10 PRs Verified · Scroll to view all ↓</span>
+              </div>
+
+              <!-- Scrollable Contributions List -->
+              <div class="contributions-scroll-container">
+                <!-- PR 1: R38-T041 -->
+                <article class="pr-item">
+                  <div class="pr-item-top">
+                    <div class="pr-meta-group">
+                      <span class="task-badge">R38-T041</span>
+                      <span class="topic-tag">Natural Language Processing</span>
+                      <span class="pr-status-pill open">Open</span>
+                    </div>
+                    <span class="pr-number-tag">PR #61</span>
+                  </div>
+                  <h4 class="pr-title-heading">
+                    <a href="https://github.com/S-AI-Projects/AI-For-Beginners/pull/61" target="_blank"
+                      rel="noopener noreferrer" class="pr-title-link">
+                      R38-T041: token-budget preflight (lessons/5-NLP/19-NER)
+                      <span class="link-arrow">↗</span>
+                    </a>
+                  </h4>
+                  <div class="pr-details">
+                    <p class="pr-field"><strong>Contribution Summary:</strong> Built a token-budget preflight example
+                      demonstrating token counting, truncation, budget validation, and recovery from invalid input in
+                      Named Entity Recognition pipelines.</p>
+                    <p class="pr-field"><strong>Engineering Focus:</strong> Robust edge-case handling for boundary
+                      truncation and payload validation prior to language model ingestion.</p>
+                  </div>
+                  <div class="pr-action-row">
+                    <a href="https://github.com/S-AI-Projects/AI-For-Beginners/pull/61" target="_blank"
+                      rel="noopener noreferrer" class="btn-view-pr">
+                      View Pull Request #61 ↗
+                    </a>
+                  </div>
+                </article>
+
+                <!-- PR 2: R38-T042 -->
+                <article class="pr-item">
+                  <div class="pr-item-top">
+                    <div class="pr-meta-group">
+                      <span class="task-badge">R38-T042</span>
+                      <span class="topic-tag">Computer Vision / AI Tooling</span>
+                      <span class="pr-status-pill open">Open</span>
+                    </div>
+                    <span class="pr-number-tag">PR #62</span>
+                  </div>
+                  <h4 class="pr-title-heading">
+                    <a href="https://github.com/S-AI-Projects/AI-For-Beginners/pull/62" target="_blank"
+                      rel="noopener noreferrer" class="pr-title-link">
+                      R38-T042: capability negotiation (lessons/4-ComputerVision/07-ConvNets)
+                      <span class="link-arrow">↗</span>
+                    </a>
+                  </h4>
+                  <div class="pr-details">
+                    <p class="pr-field"><strong>Contribution Summary:</strong> Implemented a capability-negotiation
+                      example demonstrating how client and server capabilities are compared and how unsupported
+                      capabilities are rejected before execution.</p>
+                    <p class="pr-field"><strong>Engineering Focus:</strong> Graceful feature contract validation,
+                      fallback logic, and descriptive error messaging for unsupported model operations.</p>
+                  </div>
+                  <div class="pr-action-row">
+                    <a href="https://github.com/S-AI-Projects/AI-For-Beginners/pull/62" target="_blank"
+                      rel="noopener noreferrer" class="btn-view-pr">
+                      View Pull Request #62 ↗
+                    </a>
+                  </div>
+                </article>
+
+                <!-- PR 3: R38-T043 -->
+                <article class="pr-item">
+                  <div class="pr-item-top">
+                    <div class="pr-meta-group">
+                      <span class="task-badge">R38-T043</span>
+                      <span class="topic-tag">Deep Reinforcement Learning</span>
+                      <span class="pr-status-pill open">Open</span>
+                    </div>
+                    <span class="pr-number-tag">PR #63</span>
+                  </div>
+                  <h4 class="pr-title-heading">
+                    <a href="https://github.com/S-AI-Projects/AI-For-Beginners/pull/63" target="_blank"
+                      rel="noopener noreferrer" class="pr-title-link">
+                      R38-T043: finite-state reward trace (lessons/6-Other/22-DeepRL)
+                      <span class="link-arrow">↗</span>
+                    </a>
+                  </h4>
+                  <div class="pr-details">
+                    <p class="pr-field"><strong>Contribution Summary:</strong> Created a simple finite-state environment
+                      to demonstrate reward tracking, state transitions, successful termination, and time-limit
+                      truncation.</p>
+                    <p class="pr-field"><strong>Engineering Focus:</strong> Deterministic environment simulation,
+                      transition step assertions, and episode lifecycle management under constraint boundaries.</p>
+                  </div>
+                  <div class="pr-action-row">
+                    <a href="https://github.com/S-AI-Projects/AI-For-Beginners/pull/63" target="_blank"
+                      rel="noopener noreferrer" class="btn-view-pr">
+                      View Pull Request #63 ↗
+                    </a>
+                  </div>
+                </article>
+
+                <!-- PR 4: R38-T044 -->
+                <article class="pr-item">
+                  <div class="pr-item-top">
+                    <div class="pr-meta-group">
+                      <span class="task-badge">R38-T044</span>
+                      <span class="topic-tag">Classification Metrics</span>
+                      <span class="pr-status-pill open">Open</span>
+                    </div>
+                    <span class="pr-number-tag">PR #74</span>
+                  </div>
+                  <h4 class="pr-title-heading">
+                    <a href="https://github.com/S-AI-Projects/AI-For-Beginners/pull/74" target="_blank"
+                      rel="noopener noreferrer" class="pr-title-link">
+                      R38-T044: classification evaluation (lessons/X-Extras/X1-MultiModal)
+                      <span class="link-arrow">↗</span>
+                    </a>
+                  </h4>
+                  <div class="pr-details">
+                    <p class="pr-field"><strong>Contribution Summary:</strong> Implemented a classification evaluation
+                      example using true positives, false positives, true negatives, and false negatives to calculate
+                      precision and recall, including zero-denominator handling.</p>
+                    <p class="pr-field"><strong>Engineering Focus:</strong> Accurate metric computation,
+                      division-by-zero resilience, and transparent validation across imbalanced class distributions.</p>
+                  </div>
+                  <div class="pr-action-row">
+                    <a href="https://github.com/S-AI-Projects/AI-For-Beginners/pull/74" target="_blank"
+                      rel="noopener noreferrer" class="btn-view-pr">
+                      View Pull Request #74 ↗
+                    </a>
+                  </div>
+                </article>
+
+                <!-- PR 5: R38-T045 -->
+                <article class="pr-item">
+                  <div class="pr-item-top">
+                    <div class="pr-meta-group">
+                      <span class="task-badge">R38-T045</span>
+                      <span class="topic-tag">Neural Networks</span>
+                      <span class="pr-status-pill open">Open</span>
+                    </div>
+                    <span class="pr-number-tag">PR #75</span>
+                  </div>
+                  <h4 class="pr-title-heading">
+                    <a href="https://github.com/S-AI-Projects/AI-For-Beginners/pull/75" target="_blank"
+                      rel="noopener noreferrer" class="pr-title-link">
+                      R38-T045: single perceptron update — offline service adapter
+                      (lessons/3-NeuralNetworks/04-OwnFramework)
+                      <span class="link-arrow">↗</span>
+                    </a>
+                  </h4>
+                  <div class="pr-details">
+                    <p class="pr-field"><strong>Contribution Summary:</strong> Created a deterministic perceptron update
+                      example demonstrating prediction, weight updates, bias adjustment, and a simple local predictor
+                      interface.</p>
+                    <p class="pr-field"><strong>Engineering Focus:</strong> Step-by-step mathematical verification of
+                      forward propagation and gradient updates with zero external dependency overhead.</p>
+                  </div>
+                  <div class="pr-action-row">
+                    <a href="https://github.com/S-AI-Projects/AI-For-Beginners/pull/75" target="_blank"
+                      rel="noopener noreferrer" class="btn-view-pr">
+                      View Pull Request #75 ↗
+                    </a>
+                  </div>
+                </article>
+
+                <!-- PR 6: R38-T046 -->
+                <article class="pr-item">
+                  <div class="pr-item-top">
+                    <div class="pr-meta-group">
+                      <span class="task-badge">R38-T046</span>
+                      <span class="topic-tag">Natural Language Processing</span>
+                      <span class="pr-status-pill open">Open</span>
+                    </div>
+                    <span class="pr-number-tag">PR #76</span>
+                  </div>
+                  <h4 class="pr-title-heading">
+                    <a href="https://github.com/S-AI-Projects/AI-For-Beginners/pull/76" target="_blank"
+                      rel="noopener noreferrer" class="pr-title-link">
+                      R38-T046: cosine-similarity lookup — evaluation experiment (lessons/5-NLP/16-RNN)
+                      <span class="link-arrow">↗</span>
+                    </a>
+                  </h4>
+                  <div class="pr-details">
+                    <p class="pr-field"><strong>Contribution Summary:</strong> Implemented cosine similarity between
+                      vectors and explored different input configurations, including identical vectors, orthogonal
+                      vectors, and zero-vector handling.</p>
+                    <p class="pr-field"><strong>Engineering Focus:</strong> Vector geometric relationships, norm
+                      computation safety, and automated test cases across multi-dimensional embedding spaces.</p>
+                  </div>
+                  <div class="pr-action-row">
+                    <a href="https://github.com/S-AI-Projects/AI-For-Beginners/pull/76" target="_blank"
+                      rel="noopener noreferrer" class="btn-view-pr">
+                      View Pull Request #76 ↗
+                    </a>
+                  </div>
+                </article>
+
+                <!-- PR 7: R38-T047 -->
+                <article class="pr-item">
+                  <div class="pr-item-top">
+                    <div class="pr-meta-group">
+                      <span class="task-badge">R38-T047</span>
+                      <span class="topic-tag">Natural Language Processing</span>
+                      <span class="pr-status-pill open">Open</span>
+                    </div>
+                    <span class="pr-number-tag">PR #77</span>
+                  </div>
+                  <h4 class="pr-title-heading">
+                    <a href="https://github.com/S-AI-Projects/AI-For-Beginners/pull/77" target="_blank"
+                      rel="noopener noreferrer" class="pr-title-link">
+                      R38-T047: cosine-similarity lookup — scenario assessment (lessons/5-NLP/16-RNN)
+                      <span class="link-arrow">↗</span>
+                    </a>
+                  </h4>
+                  <div class="pr-details">
+                    <p class="pr-field"><strong>Contribution Summary:</strong> Added applied scenarios to test
+                      understanding of cosine similarity, expected outputs, zero-vector edge cases, and appropriate
+                      boundary handling.</p>
+                    <p class="pr-field"><strong>Engineering Focus:</strong> Scenario validation suite assessing boundary
+                      outputs [-1, 1], non-numeric safeguards, and clear pedagogical explanations.</p>
+                  </div>
+                  <div class="pr-action-row">
+                    <a href="https://github.com/S-AI-Projects/AI-For-Beginners/pull/77" target="_blank"
+                      rel="noopener noreferrer" class="btn-view-pr">
+                      View Pull Request #77 ↗
+                    </a>
+                  </div>
+                </article>
+
+                <!-- PR 8: R38-T048 -->
+                <article class="pr-item">
+                  <div class="pr-item-top">
+                    <div class="pr-meta-group">
+                      <span class="task-badge">R38-T048</span>
+                      <span class="topic-tag">Natural Language Processing</span>
+                      <span class="pr-status-pill open">Open</span>
+                    </div>
+                    <span class="pr-number-tag">PR #78</span>
+                  </div>
+                  <h4 class="pr-title-heading">
+                    <a href="https://github.com/S-AI-Projects/AI-For-Beginners/pull/78" target="_blank"
+                      rel="noopener noreferrer" class="pr-title-link">
+                      R38-T048: token-budget preflight — failure and recovery example (lessons/5-NLP/13-TextRep)
+                      <span class="link-arrow">↗</span>
+                    </a>
+                  </h4>
+                  <div class="pr-details">
+                    <p class="pr-field"><strong>Contribution Summary:</strong> Built a token-budget preflight example
+                      demonstrating token counting, truncation, budget validation, and recovery from invalid input.</p>
+                    <p class="pr-field"><strong>Engineering Focus:</strong> Demonstrating reproducible failure modes and
+                      automated recovery paths when user payloads exceed allocated token windows.</p>
+                  </div>
+                  <div class="pr-action-row">
+                    <a href="https://github.com/S-AI-Projects/AI-For-Beginners/pull/78" target="_blank"
+                      rel="noopener noreferrer" class="btn-view-pr">
+                      View Pull Request #78 ↗
+                    </a>
+                  </div>
+                </article>
+
+                <!-- PR 9: R38-T049 -->
+                <article class="pr-item">
+                  <div class="pr-item-top">
+                    <div class="pr-meta-group">
+                      <span class="task-badge">R38-T049</span>
+                      <span class="topic-tag">Computer Vision</span>
+                      <span class="pr-status-pill open">Open</span>
+                    </div>
+                    <span class="pr-number-tag">PR #79</span>
+                  </div>
+                  <h4 class="pr-title-heading">
+                    <a href="https://github.com/S-AI-Projects/AI-For-Beginners/pull/79" target="_blank"
+                      rel="noopener noreferrer" class="pr-title-link">
+                      R38-T049: tensor-shape contract — runnable concept example (lessons/4-ComputerVision/06-IntroCV)
+                      <span class="link-arrow">↗</span>
+                    </a>
+                  </h4>
+                  <div class="pr-details">
+                    <p class="pr-field"><strong>Contribution Summary:</strong> Implemented a tensor-shape validation and
+                      normalization example that converts pixel values from the 0–255 range into the 0–1 range while
+                      preserving the input shape.</p>
+                    <p class="pr-field"><strong>Engineering Focus:</strong> Tensor dimensionality contract enforcement,
+                      numeric scaling integrity, and unit tests guarding against shape mutation.</p>
+                  </div>
+                  <div class="pr-action-row">
+                    <a href="https://github.com/S-AI-Projects/AI-For-Beginners/pull/79" target="_blank"
+                      rel="noopener noreferrer" class="btn-view-pr">
+                      View Pull Request #79 ↗
+                    </a>
+                  </div>
+                </article>
+
+                <!-- PR 10: R38-T050 -->
+                <article class="pr-item">
+                  <div class="pr-item-top">
+                    <div class="pr-meta-group">
+                      <span class="task-badge">R38-T050</span>
+                      <span class="topic-tag">Object Detection / Computer Vision</span>
+                      <span class="pr-status-pill open">Open</span>
+                    </div>
+                    <span class="pr-number-tag">PR #80</span>
+                  </div>
+                  <h4 class="pr-title-heading">
+                    <a href="https://github.com/S-AI-Projects/AI-For-Beginners/pull/80" target="_blank"
+                      rel="noopener noreferrer" class="pr-title-link">
+                      R38-T050: bounding-box intersection over union with boundary cases
+                      (lessons/4-ComputerVision/11-ObjectDetection)
+                      <span class="link-arrow">↗</span>
+                    </a>
+                  </h4>
+                  <div class="pr-details">
+                    <p class="pr-field"><strong>Contribution Summary:</strong> Implemented Intersection over Union (IoU)
+                      for bounding boxes, including overlapping, identical, disjoint, boundary-touching, and invalid-box
+                      scenarios.</p>
+                    <p class="pr-field"><strong>Engineering Focus:</strong> Geometric intersection math, edge-touching
+                      zero-area resolution, degenerate coordinate checks, and comprehensive assertion suites.</p>
+                  </div>
+                  <div class="pr-action-row">
+                    <a href="https://github.com/S-AI-Projects/AI-For-Beginners/pull/80" target="_blank"
+                      rel="noopener noreferrer" class="btn-view-pr">
+                      View Pull Request #80 ↗
+                    </a>
+                  </div>
+                </article>
+              </div>
+
+              <div class="tech-tags">
+                <span class="tech-tag">Python 3</span>
+                <span class="tech-tag">Machine Learning</span>
+                <span class="tech-tag">Computer Vision</span>
+                <span class="tech-tag">NLP</span>
+                <span class="tech-tag">Reinforcement Learning</span>
+                <span class="tech-tag">Unit Testing</span>
+                <span class="tech-tag">GitHub PRs</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== 04 PROJECTS SECTION ===== -->
+      <section class="section-wrapper" id="projects"
+        style="background-color: var(--bg-secondary); border-top: 1px solid var(--border-light); border-bottom: 1px solid var(--border-light);">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-tag">FEATURED WORK</span>
+            <h2 class="section-title">Projects</h2>
+            <p class="section-description">
+              A curated selection of software systems, developer tools, and machine learning architectures I've built.
+            </p>
+          </div>
+
+          <div class="projects-grid">
+            <!-- Box 1: DepVault -->
+            <article class="project-card">
+              <div class="project-card-main-content">
+                <div class="project-card-top">
+                  <div class="project-icon-box" aria-hidden="true">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                    </svg>
+                  </div>
+                  <a href="https://depvault.netlify.app/" target="_blank" rel="noopener noreferrer"
+                    class="project-gh-badge" title="Visit DepVault Application">
+                    <span>Visit Application</span>
+                    <span>↗</span>
+                  </a>
+                </div>
+                <h3 class="project-card-title">DepVault</h3>
+                <p class="project-card-desc">
+                  A centralized dependency security and vulnerability management vault designed to inspect, audit, and
+                  track third-party packages, lockfiles, and software supply-chain integrity.
+                </p>
+              </div>
+              <div class="project-card-footer">
+                <div class="tech-tags">
+                  <span class="tech-tag">Python</span>
+                  <span class="tech-tag">Security</span>
+                  <span class="tech-tag">Dependencies</span>
+                </div>
+                <a href="https://github.com/VaikunthAnkola/DepVault" target="_blank" rel="noopener noreferrer"
+                  class="btn-project-view">
+                  <span>View Repository</span>
+                  <span>↗</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- Box 2: LLM-Pipeline-Explorer -->
+            <article class="project-card">
+              <div class="project-card-main-content">
+                <div class="project-card-top">
+                  <div class="project-icon-box" aria-hidden="true">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                    </svg>
+                  </div>
+                  <a href="https://llm-pipeline-explorer-rust.vercel.app/" target="_blank"
+                    rel="noopener noreferrer" class="project-gh-badge" title="Visit LLM-Pipeline-Explorer Application">
+                    <span>Visit Application</span>
+                    <span>↗</span>
+                  </a>
+                </div>
+                <h3 class="project-card-title">LLM-Pipeline-Explorer</h3>
+                <p class="project-card-desc">
+                  An interactive exploration and benchmarking framework for visualizing multi-stage LLM generation
+                  pipelines, token budgets, prompt formatting, and latency bottlenecks.
+                </p>
+              </div>
+              <div class="project-card-footer">
+                <div class="tech-tags">
+                  <span class="tech-tag">Python</span>
+                  <span class="tech-tag">LLMs</span>
+                  <span class="tech-tag">Pipelines</span>
+                </div>
+                <a href="https://github.com/VaikunthAnkola/LLM-Pipeline-Explorer" target="_blank"
+                  rel="noopener noreferrer" class="btn-project-view">
+                  <span>View Repository</span>
+                  <span>↗</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- Box 3: Perplexity-Explorer -->
+            <article class="project-card">
+              <div class="project-card-main-content">
+                <div class="project-card-top">
+                  <div class="project-icon-box" aria-hidden="true">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <line x1="12" y1="16" x2="12" y2="12"></line>
+                      <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                    </svg>
+                  </div>
+                  <a href="https://perplexity-explorer-nu.vercel.app/" target="_blank"
+                    rel="noopener noreferrer" class="project-gh-badge" title="Visit Perplexity-Explorer Application">
+                    <span>Visit Application</span>
+                    <span>↗</span>
+                  </a>
+                </div>
+                <h3 class="project-card-title">Perplexity-Explorer</h3>
+                <p class="project-card-desc">
+                  An analytical toolkit for calculating, visualizing, and dissecting language model perplexity across
+                  tokens, inspecting probability distributions and output confidence.
+                </p>
+              </div>
+              <div class="project-card-footer">
+                <div class="tech-tags">
+                  <span class="tech-tag">NLP</span>
+                  <span class="tech-tag">Deep Learning</span>
+                  <span class="tech-tag">Evaluation</span>
+                </div>
+                <a href="https://github.com/VaikunthAnkola/Perplexity-Explorer" target="_blank"
+                  rel="noopener noreferrer" class="btn-project-view">
+                  <span>View Repository</span>
+                  <span>↗</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- Box 4: Minigit -->
+            <article class="project-card">
+              <div class="project-card-main-content">
+                <div class="project-card-top">
+                  <div class="project-icon-box" aria-hidden="true">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="18" cy="18" r="3"></circle>
+                      <circle cx="6" cy="6" r="3"></circle>
+                      <path d="M13 6h3a2 2 0 0 1 2 2v7"></path>
+                      <line x1="6" y1="9" x2="6" y2="21"></line>
+                    </svg>
+                  </div>
+                  <a href="https://github.com/VaikunthAnkola/minigit" target="_blank" rel="noopener noreferrer"
+                    class="project-gh-badge" title="View minigit on GitHub">
+                    <span>GitHub</span>
+                    <span>↗</span>
+                  </a>
+                </div>
+                <h3 class="project-card-title">Minigit</h3>
+                <p class="project-card-desc">
+                  A lightweight, from-scratch implementation of Git in Python that reproduces core version control
+                  mechanics including SHA-1 content hashing, tree objects, commits, staging, and branch tracking.
+                </p>
+              </div>
+              <div class="project-card-footer">
+                <div class="tech-tags">
+                  <span class="tech-tag">Python</span>
+                  <span class="tech-tag">Systems</span>
+                  <span class="tech-tag">Git Internals</span>
+                </div>
+                <a href="https://github.com/VaikunthAnkola/minigit" target="_blank" rel="noopener noreferrer"
+                  class="btn-project-view">
+                  <span>View Repository</span>
+                  <span>↗</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- Box 5: Keep-Connect -->
+            <article class="project-card">
+              <div class="project-card-main-content">
+                <div class="project-card-top">
+                  <div class="project-icon-box" aria-hidden="true">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+                      <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+                    </svg>
+                  </div>
+                  <a href="https://keep-connect.replit.app/" target="_blank" rel="noopener noreferrer"
+                    class="project-gh-badge" title="Open Keep Connect Live App">
+                    <span>Live App</span>
+                    <span>↗</span>
+                  </a>
+                </div>
+                <h3 class="project-card-title">Keep Connect</h3>
+                <p class="project-card-desc">
+                  A full-stack web application designed for seamless networking, communication, and persistent connectivity between users with responsive real-time interactions.
+                </p>
+              </div>
+              <div class="project-card-footer">
+                <div class="tech-tags">
+                  <span class="tech-tag">Full-Stack</span>
+                  <span class="tech-tag">Web App</span>
+                  <span class="tech-tag">Replit</span>
+                </div>
+                <a href="https://keep-connect.replit.app/" target="_blank" rel="noopener noreferrer"
+                  class="btn-project-view">
+                  <span>Visit Application</span>
+                  <span>↗</span>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== 05 EDUCATION & ACHIEVEMENTS ===== -->
+      <section class="section-wrapper" id="education">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-tag">ACADEMICS &amp; CONTESTS</span>
+            <h2 class="section-title">Education &amp; Achievements</h2>
+            <p class="section-description">
+              My academic journey, technical experiences and participation in competitive events.
+            </p>
+          </div>
+
+          <div class="edu-achievements-grid">
+            <!-- Column 1: Formal Education -->
+            <div class="edu-card-standalone">
+              <div class="edu-card-header">
+                <div class="edu-card-header-left">
+                  <div class="edu-header-icon-box" aria-hidden="true">🎓</div>
+                  <div>
+                    <h3 class="edu-header-title">Formal Education</h3>
+                    <p class="edu-header-subtitle">Academic foundations &amp; degree milestones</p>
+                  </div>
+                </div>
+                <span class="edu-count-badge">2 Milestones</span>
+              </div>
+
+              <div class="edu-milestones-list">
+                <!-- Milestone 1: B.Tech -->
+                <div class="edu-milestone-card active">
+                  <div class="milestone-top-row">
+                    <div class="milestone-title-group">
+                      <span class="milestone-bullet">›</span>
+                      <h4 class="milestone-degree">Bachelor of Technology (B.Tech)</h4>
+                    </div>
+                    <span class="milestone-status-badge active">
+                      <span class="status-pulse-dot"></span>
+                      Currently Pursuing
+                    </span>
+                  </div>
+
+                  <p class="milestone-specialization">
+                    Computer Science and Engineering – Artificial Intelligence and Machine Learning (CSE-AIML)
+                  </p>
+
+                  <div class="milestone-institution-row">
+                    <div class="institution-meta-item">
+                      <span class="meta-icon">🏛️</span>
+                      <span class="institution-name">Newton School of Technology</span>
+                    </div>
+                    <span class="milestone-tag">Pune Campus</span>
+                    <span class="milestone-tag milestone-year-tag">First Year · 2024–2028</span>
+                  </div>
+
+                  <div class="milestone-focus-tags">
+                    <span class="tech-tag">Data Structures &amp; Algorithms</span>
+                    <span class="tech-tag">AI &amp; Machine Learning</span>
+                    <span class="tech-tag">FullStack Engineering</span>
+                  </div>
+                </div>
+
+                <!-- Milestone 2: Class XII -->
+                <div class="edu-milestone-card completed">
+                  <div class="milestone-top-row">
+                    <div class="milestone-title-group">
+                      <span class="milestone-bullet">›</span>
+                      <h4 class="milestone-degree">Higher Secondary Education (Class XII)</h4>
+                    </div>
+                    <span class="milestone-status-badge completed">
+                      ✓ Completed
+                    </span>
+                  </div>
+
+                  <p class="milestone-specialization">
+                    Senior Secondary Examination — Science Stream (Physics, Chemistry, Mathematics &amp; Computer
+                    Science)
+                  </p>
+
+                  <div class="milestone-institution-row">
+                    <div class="institution-meta-item">
+                      <span class="meta-icon">🏫</span>
+                      <span class="institution-name">Shree P.V. Modi School</span>
+                    </div>
+                    <span class="milestone-tag">📍 Gujarat</span>
+                  </div>
+
+                  <div class="milestone-focus-tags">
+                    <span class="tech-tag">Advanced Mathematics</span>
+                    <span class="tech-tag">Computer Science</span>
+                    <span class="tech-tag">Logical Reasoning</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Column 2: Hackathons & Competitions -->
+            <div class="edu-card-standalone">
+              <div class="edu-card-header">
+                <div class="edu-card-header-left">
+                  <div class="edu-header-icon-box" aria-hidden="true">🏆</div>
+                  <div>
+                    <h3 class="edu-header-title">Hackathons &amp; Competitions</h3>
+                    <p class="edu-header-subtitle">Competitive coding &amp; collaborative engineering</p>
+                  </div>
+                </div>
+                <span class="edu-count-badge">3 Contests</span>
+              </div>
+
+              <div class="competitions-list-enhanced">
+                <!-- Contest 1: Hacktoberfest -->
+                <div class="competition-card-enhanced">
+                  <div class="comp-top-row">
+                    <div class="comp-title-group">
+                      <div class="comp-icon-badge" aria-hidden="true">🌐</div>
+                      <h4 class="comp-title">Hacktoberfest</h4>
+                    </div>
+                    <span class="comp-category-badge open-source">Open Source</span>
+                  </div>
+
+                  <p class="comp-description">
+                    Participated in an open-source contribution initiative focused on contributing to public
+                    repositories, collaborative development, and understanding real-world GitHub workflows.
+                  </p>
+
+                  <div class="comp-tags-row">
+                    <span class="tech-tag">Open Source</span>
+                    <span class="tech-tag">Git &amp; GitHub</span>
+                    <span class="tech-tag">Pull Requests</span>
+                  </div>
+                </div>
+
+                <!-- Contest 2: Smart India Hackathon -->
+                <div class="competition-card-enhanced">
+                  <div class="comp-top-row">
+                    <div class="comp-title-group">
+                      <div class="comp-icon-badge" aria-hidden="true">🇮🇳</div>
+                      <h4 class="comp-title">Smart India Hackathon (SIH)</h4>
+                    </div>
+                    <span class="comp-category-badge hackathon">National Hackathon</span>
+                  </div>
+
+                  <p class="comp-description">
+                    Participated in a national-level innovation and problem-solving competition focused on developing
+                    technology-based solutions to real-world problems.
+                  </p>
+
+                  <div class="comp-tags-row">
+                    <span class="tech-tag">Problem Solving</span>
+                    <span class="tech-tag">Rapid Prototyping</span>
+                    <span class="tech-tag">Team Collaboration</span>
+                  </div>
+                </div>
+
+                <!-- Contest 3: ICPC -->
+                <div class="competition-card-enhanced">
+                  <div class="comp-top-row">
+                    <div class="comp-title-group">
+                      <div class="comp-icon-badge" aria-hidden="true">⚡</div>
+                      <h4 class="comp-title">ICPC – International Collegiate Programming Contest</h4>
+                    </div>
+                    <span class="comp-category-badge cp">Competitive Programming</span>
+                  </div>
+
+                  <p class="comp-description">
+                    Participated in a competitive programming contest focused on algorithmic thinking, logical
+                    reasoning, and efficient problem solving under strict time constraints.
+                  </p>
+
+                  <div class="comp-tags-row">
+                    <span class="tech-tag">Algorithms</span>
+                    <span class="tech-tag">Data Structures</span>
+                    <span class="tech-tag">Time Complexity</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== 04 CONTACT (MATCHING THEME) ===== -->
+      <section class="section-wrapper" id="contact"
+        style="background-color: var(--bg-secondary); border-top: 1px solid var(--border-light);">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-tag">GET IN TOUCH</span>
+            <h2 class="section-title">Let's Build Something Exceptional</h2>
+            <p class="section-description">
+              I am actively seeking software engineering opportunities, internships, and collaborations. Whether you
+              have a project idea or want to discuss system architectures, I'd love to connect.
+            </p>
+          </div>
+
+          <div class="contact-card-box">
+            <div class="contact-header-badge">
+              <span class="status-pulse-dot" style="background: #22c55e; box-shadow: 0 0 0 2px rgba(34, 197, 94, 0.3);"></span>
+              <span>Available for New Opportunities</span>
+            </div>
+
+            <div class="contact-channels-grid">
+              <!-- Email Card -->
+              <a href="mailto:vaikunthankola@gmail.com" class="contact-channel-card featured">
+                <div class="contact-channel-icon-box">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                  </svg>
+                </div>
+                <div class="contact-channel-info">
+                  <span class="contact-channel-label">Direct Mail</span>
+                  <span class="contact-channel-value">vaikunthankola@gmail.com</span>
+                </div>
+                <span class="contact-action-badge">Send Email ↗</span>
+              </a>
+
+              <!-- LinkedIn Card -->
+              <a href="https://www.linkedin.com/in/vaikunth-ankola-125442433/" target="_blank" rel="noopener noreferrer" class="contact-channel-card">
+                <div class="contact-channel-icon-box">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.762-2.8-5-2.8zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                  </svg>
+                </div>
+                <div class="contact-channel-info">
+                  <span class="contact-channel-label">Professional Network</span>
+                  <span class="contact-channel-value">linkedin.com/in/vaikunth-ankola-125442433</span>
+                </div>
+                <span class="contact-action-badge">Connect ↗</span>
+              </a>
+
+              <!-- GitHub Card -->
+              <a href="https://github.com/VaikunthAnkola" target="_blank" rel="noopener noreferrer" class="contact-channel-card">
+                <div class="contact-channel-icon-box">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+                  </svg>
+                </div>
+                <div class="contact-channel-info">
+                  <span class="contact-channel-label">Open Source &amp; Code</span>
+                  <span class="contact-channel-value">github.com/VaikunthAnkola</span>
+                </div>
+                <span class="contact-action-badge">Follow ↗</span>
+              </a>
+            </div>
+
+            <div class="contact-footer-note">
+              <span>⚡ Fast Response · Typically replies within 24 hours</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="site-footer" role="contentinfo">
+      <hr class="section-rule" aria-hidden="true">
+      <div class="footer-inner">
+        <p class="footer-copy">&copy; 2026 Vaikunth Ankola</p>
+        <a href="#hero" class="btn-link back-to-top">Back to top ↑</a>
+      </div>
+    </footer>
+  </div> <!-- /.page-wrapper -->
+
+  <script src="script.js"></script>
+</body>
+
+</html>
