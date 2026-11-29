@@ -66,51 +66,6 @@
   --transition-normal: 0.35s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-/* --- Dark Theme (Active by default per screenshot) --- */
-:root:has(#theme-checkbox:checked),
-html[data-theme="dark"],
-[data-theme="dark"] {
-  --bg-primary: #121110;
-  --bg-secondary: #191816;
-  --bg-card: #1F1D1A;
-  --bg-card-hover: #262420;
-  --bg-card-subtle: #171614;
-  --bg-glass: rgba(18, 17, 16, 0.88);
-
-  --border-light: rgba(221, 184, 146, 0.12);
-  --border-hover: rgba(221, 184, 146, 0.35);
-  --border-strong: #3A352F;
-
-  --text-primary: #F7F4EE;
-  --text-secondary: #B8B0A2;
-  --text-muted: #7A7266;
-  --text-inverse: #121110;
-
-  --accent-primary: #DDB892;
-  --accent-secondary: #E6CCB2;
-  --accent-tertiary: #B08968;
-  --accent-warm-tint: rgba(221, 184, 146, 0.12);
-  --accent-glow: rgba(221, 184, 146, 0.35);
-
-  --blueprint-grid: rgba(221, 184, 146, 0.07);
-  --circuit-line: rgba(221, 184, 146, 0.35);
-  --circuit-node: #E6CCB2;
-
-  --gear-base: #3E3832;
-  --gear-detail: #635A51;
-  --gear-accent: #DDB892;
-
-  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.35);
-  --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.55);
-  --shadow-lg: 0 20px 48px rgba(0, 0, 0, 0.7);
-  --shadow-inner: inset 0 2px 4px rgba(0, 0, 0, 0.4);
-
-  --bg: var(--bg-primary);
-  --ink: var(--text-primary);
-  --muted: var(--text-secondary);
-  --rule: var(--border-light);
-  --accent: var(--accent-primary);
-}
 
 /* Base reset */
 *,
@@ -226,11 +181,6 @@ svg {
   will-change: transform;
 }
 
-[data-theme="dark"] .cursor-dot {
-  background-color: #F7E3D0;
-  box-shadow: 0 0 10px rgba(247, 227, 208, 0.9), 0 0 20px rgba(221, 184, 146, 0.6);
-}
-
 /* Base Geometric Particle Container */
 .cursor-particle {
   pointer-events: none;
@@ -265,12 +215,6 @@ svg {
   box-shadow: 0 2px 6px rgba(92, 56, 34, 0.25);
 }
 
-[data-theme="dark"] .cursor-particle.shape-square {
-  border: 2px solid #E6CCB2;
-  background: rgba(230, 204, 178, 0.25);
-  box-shadow: 0 0 12px rgba(230, 204, 178, 0.65);
-}
-
 /* 2. Diamond: Rotated rhombus */
 .cursor-particle.shape-diamond {
   width: 13px;
@@ -280,12 +224,6 @@ svg {
   transform: rotate(45deg);
   border-radius: 2px;
   box-shadow: 0 2px 6px rgba(127, 79, 36, 0.25);
-}
-
-[data-theme="dark"] .cursor-particle.shape-diamond {
-  border: 2px solid #DDB892;
-  background: rgba(221, 184, 146, 0.3);
-  box-shadow: 0 0 12px rgba(221, 184, 146, 0.7);
 }
 
 /* 3. Circle: Blueprint orbital node */
@@ -298,12 +236,6 @@ svg {
   box-shadow: 0 2px 6px rgba(92, 56, 34, 0.2);
 }
 
-[data-theme="dark"] .cursor-particle.shape-circle {
-  border: 2px solid #F3DFC1;
-  background: rgba(243, 223, 193, 0.22);
-  box-shadow: 0 0 12px rgba(243, 223, 193, 0.65);
-}
-
 /* 4. Triangle: Equilateral delta polygon */
 .cursor-particle.shape-triangle {
   width: 0;
@@ -313,11 +245,6 @@ svg {
   border-bottom: 14px solid #5C3822;
   background: transparent;
   filter: drop-shadow(0 2px 4px rgba(92, 56, 34, 0.3));
-}
-
-[data-theme="dark"] .cursor-particle.shape-triangle {
-  border-bottom-color: #E6CCB2;
-  filter: drop-shadow(0 0 8px rgba(230, 204, 178, 0.8));
 }
 
 /* 5. Cross / Plus: Mathematical algorithmic sign */
@@ -350,15 +277,6 @@ svg {
   height: 15px;
 }
 
-[data-theme="dark"] .cursor-particle.shape-cross {
-  filter: drop-shadow(0 0 8px rgba(230, 204, 178, 0.75));
-}
-
-[data-theme="dark"] .cursor-particle.shape-cross::before,
-[data-theme="dark"] .cursor-particle.shape-cross::after {
-  background: #F7E3D0;
-}
-
 /* Hide on touch devices without a pointer */
 @media (hover: none) and (pointer: coarse) {
   .cursor-dot,
@@ -367,16 +285,6 @@ svg {
   }
 }
 
-/* ==========================================================================
-   Hidden Checkbox Theme Controller
-   ========================================================================== */
-.theme-checkbox {
-  position: absolute;
-  opacity: 0;
-  width: 0;
-  height: 0;
-  pointer-events: none;
-}
 
 /* ==========================================================================
    Top Reading Progress Bar
@@ -543,66 +451,10 @@ svg {
   gap: 1.25rem;
 }
 
-/* Theme Switch Toggle Switch UI */
-.theme-switch-label {
-  display: inline-flex;
-  align-items: center;
-  justify-content: space-between;
-  width: 64px;
-  height: 32px;
-  padding: 4px;
-  background: var(--bg-card-subtle);
-  border: 1px solid var(--border-strong);
-  border-radius: var(--radius-full);
-  cursor: pointer;
-  position: relative;
-  box-shadow: var(--shadow-inner);
-  transition: background-color var(--transition-normal), border-color var(--transition-normal);
-}
-
-.theme-switch-label:hover {
-  border-color: var(--accent-secondary);
-}
-
-.theme-switch-slider {
-  position: absolute;
-  top: 3px;
-  left: 4px;
-  width: 24px;
-  height: 24px;
-  border-radius: 50%;
-  background: var(--accent-primary);
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
-  transition: transform var(--transition-normal), background-color var(--transition-normal);
-  z-index: 2;
-}
-
-/* When checkbox is checked, slide toggle to right */
-.theme-checkbox:checked~.page-wrapper .theme-switch-slider,
-html[data-theme="dark"] .theme-switch-slider {
-  transform: translateX(32px);
-}
-
-.switch-icon {
-  font-size: 0.85rem;
-  line-height: 1;
-  z-index: 1;
-  user-select: none;
-  opacity: 0.85;
-}
-
-.switch-icon-sun {
-  margin-left: 3px;
-}
-
-.switch-icon-moon {
-  margin-right: 3px;
-}
-
 /* Connect Button (Refined Compact Pill) */
 .btn-connect {
   background: var(--accent-primary);
-  color: #121110 !important;
+  color: var(--text-inverse) !important;
   font-weight: 600;
   padding: 0.38rem 0.95rem;
   font-size: 0.8rem;
@@ -782,10 +634,10 @@ html[data-theme="dark"] .theme-switch-slider {
   border: 1px solid transparent;
 }
 
-/* Solid Peach Button: Explore About Me ↓ */
+/* Solid Accent Button: Explore About Me ↓ */
 .btn-primary {
   background: var(--accent-primary);
-  color: #121110 !important;
+  color: var(--text-inverse) !important;
   font-weight: 700;
   border-radius: var(--radius-full);
   box-shadow: 0 4px 16px var(--accent-glow);
@@ -1805,11 +1657,6 @@ html[data-theme="dark"] .theme-switch-slider {
   border: 1px solid rgba(16, 185, 129, 0.35);
 }
 
-[data-theme="dark"] .pr-status-pill.open {
-  background: rgba(16, 185, 129, 0.18);
-  color: #34d399;
-  border: 1px solid rgba(16, 185, 129, 0.4);
-}
 
 .pr-status-pill.open::before {
   content: "";
@@ -2049,9 +1896,6 @@ html[data-theme="dark"] .theme-switch-slider {
   box-shadow: var(--shadow-sm);
 }
 
-[data-theme="dark"] .btn-project-view:hover {
-  color: #121110;
-}
 
 /* Card 3: Education & Achievements Details */
 .academic-badge-tag {
@@ -2228,11 +2072,6 @@ html[data-theme="dark"] .theme-switch-slider {
   border: 1px solid rgba(8, 145, 178, 0.35);
 }
 
-[data-theme="dark"] .milestone-status-badge.active {
-  color: #22D3EE;
-  background: rgba(34, 211, 238, 0.14);
-  border-color: rgba(34, 211, 238, 0.35);
-}
 
 .milestone-status-badge.completed {
   color: #10B981;
@@ -2240,11 +2079,6 @@ html[data-theme="dark"] .theme-switch-slider {
   border: 1px solid rgba(16, 185, 129, 0.35);
 }
 
-[data-theme="dark"] .milestone-status-badge.completed {
-  color: #34D399;
-  background: rgba(52, 211, 153, 0.14);
-  border-color: rgba(52, 211, 153, 0.35);
-}
 
 .status-pulse-dot {
   width: 6px;
@@ -2255,10 +2089,6 @@ html[data-theme="dark"] .theme-switch-slider {
   display: inline-block;
 }
 
-[data-theme="dark"] .status-pulse-dot {
-  background: #22D3EE;
-  box-shadow: 0 0 0 2px rgba(34, 211, 238, 0.35);
-}
 
 .milestone-specialization {
   font-size: 0.88rem;
@@ -2391,21 +2221,11 @@ html[data-theme="dark"] .theme-switch-slider {
   border: 1px solid rgba(37, 99, 235, 0.3);
 }
 
-[data-theme="dark"] .comp-category-badge.open-source {
-  color: #60A5FA;
-  background: rgba(96, 165, 250, 0.12);
-  border-color: rgba(96, 165, 250, 0.3);
-}
 
 .comp-category-badge.hackathon {
   color: #D97706;
   background: rgba(217, 119, 6, 0.1);
   border: 1px solid rgba(217, 119, 6, 0.3);
-}
-
-[data-theme="dark"] .comp-category-badge.hackathon {
-  color: #FBBF24;
-  background: rgba(251, 191, 36, 0.12);
 }
 
 .comp-category-badge.cp {
@@ -2414,10 +2234,7 @@ html[data-theme="dark"] .theme-switch-slider {
   border: 1px solid rgba(139, 92, 246, 0.3);
 }
 
-[data-theme="dark"] .comp-category-badge.cp {
-  color: #A78BFA;
-  background: rgba(167, 139, 250, 0.12);
-}
+
 
 .comp-description {
   font-size: 0.85rem;
@@ -2523,12 +2340,6 @@ html[data-theme="dark"] .theme-switch-slider {
   box-shadow: 0 6px 18px rgba(180, 83, 9, 0.25);
 }
 
-[data-theme="dark"] .skills-tab-btn.is-active {
-  color: #121110;
-  background: var(--accent-primary);
-  border-color: var(--accent-primary);
-  box-shadow: 0 6px 18px rgba(221, 184, 146, 0.25);
-}
 
 .tab-btn-icon {
   font-size: 1.15rem;
@@ -2707,9 +2518,6 @@ html[data-theme="dark"] .theme-switch-slider {
   box-shadow: var(--shadow-sm);
 }
 
-[data-theme="dark"] .cp-profile-link:hover {
-  color: #121110;
-}
 
 /* ==========================================================================
    Contact Section (Refined Card Matching Theme)
@@ -2869,9 +2677,6 @@ html[data-theme="dark"] .theme-switch-slider {
   box-shadow: var(--shadow-sm);
 }
 
-[data-theme="dark"] .contact-channel-card:hover .contact-action-badge {
-  color: #121110;
-}
 
 .contact-footer-note {
   font-size: 0.82rem;

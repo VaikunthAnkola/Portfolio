@@ -1,27 +1,16 @@
 /**
  * Portfolio — Vaikunth Ankola
- * Vanilla JavaScript: theme toggle, mobile nav, progress bar, scroll reveal.
+ * Vanilla JavaScript: mobile nav, progress bar, scroll reveal, skills tabs, particle cursor.
  */
 
 document.addEventListener('DOMContentLoaded', () => {
 
-  /* ── 1. THEME CONTROLLER ─────────────────────────────────────────── */
-  const themeCheckbox = document.getElementById('theme-checkbox');
-  const storedTheme = localStorage.getItem('va_theme');
-  const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-
-  // Default to dark mode (as shown in design reference) unless user explicitly saved light
-  const currentTheme = storedTheme ? storedTheme : (prefersDark ? 'dark' : 'dark');
-  document.documentElement.setAttribute('data-theme', currentTheme);
-
-  if (themeCheckbox) {
-    themeCheckbox.checked = (currentTheme === 'dark');
-
-    themeCheckbox.addEventListener('change', () => {
-      const nextTheme = themeCheckbox.checked ? 'dark' : 'light';
-      document.documentElement.setAttribute('data-theme', nextTheme);
-      localStorage.setItem('va_theme', nextTheme);
-    });
+  /* ── 1. LIGHT THEME ENFORCEMENT ──────────────────────────────────── */
+  document.documentElement.setAttribute('data-theme', 'light');
+  try {
+    localStorage.removeItem('va_theme');
+  } catch (e) {
+    /* localStorage access may fail in private mode */
   }
 
   /* ── 2. MOBILE NAVIGATION ────────────────────────────────────────── */
