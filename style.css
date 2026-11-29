@@ -2731,15 +2731,21 @@ html[data-theme="dark"] .theme-switch-slider {
 .contact-channel-card {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  gap: 0.95rem;
-  padding: 1.5rem 1.35rem;
+  justify-content: space-between;
+  gap: 1.35rem;
+  padding: 1.75rem 1.6rem;
   background: var(--bg-card-subtle);
   border: 1px solid var(--border-light);
   border-radius: var(--radius-md);
   text-decoration: none;
   transition: all var(--transition-normal);
   position: relative;
+}
+
+.contact-channel-top {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
 }
 
 .contact-channel-card:hover {
@@ -2760,8 +2766,8 @@ html[data-theme="dark"] .theme-switch-slider {
 }
 
 .contact-channel-icon-box {
-  width: 42px;
-  height: 42px;
+  width: 46px;
+  height: 46px;
   border-radius: var(--radius-sm);
   background: var(--bg-card);
   border: 1px solid var(--border-light);
@@ -2769,6 +2775,7 @@ html[data-theme="dark"] .theme-switch-slider {
   align-items: center;
   justify-content: center;
   color: var(--accent-primary);
+  flex-shrink: 0;
   transition: all var(--transition-fast);
 }
 
@@ -2781,8 +2788,7 @@ html[data-theme="dark"] .theme-switch-slider {
 .contact-channel-info {
   display: flex;
   flex-direction: column;
-  gap: 0.25rem;
-  width: 100%;
+  gap: 0.2rem;
   text-align: left;
 }
 
@@ -2790,34 +2796,49 @@ html[data-theme="dark"] .theme-switch-slider {
   font-family: var(--font-mono);
   font-size: 0.72rem;
   text-transform: uppercase;
-  letter-spacing: 0.05em;
+  letter-spacing: 0.06em;
   color: var(--text-muted);
 }
 
-.contact-channel-value {
-  font-size: 0.82rem;
+.contact-channel-heading {
+  font-size: 1.05rem;
   font-weight: 700;
   color: var(--text-primary);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  line-height: 1.35;
+  margin: 0;
+  line-height: 1.25;
+}
+
+.contact-action-btn-row {
+  display: flex;
+  justify-content: flex-start;
+  width: 100%;
 }
 
 .contact-action-badge {
   font-family: var(--font-mono);
-  font-size: 0.72rem;
-  font-weight: 600;
+  font-size: 0.78rem;
+  font-weight: 700;
   color: var(--accent-primary);
-  margin-top: auto;
+  background: var(--accent-warm-tint);
+  border: 1px solid var(--border-strong);
+  padding: 0.45rem 1rem;
+  border-radius: var(--radius-full);
   display: inline-flex;
   align-items: center;
-  gap: 0.25rem;
-  transition: transform var(--transition-fast);
+  gap: 0.35rem;
+  transition: all var(--transition-fast);
 }
 
 .contact-channel-card:hover .contact-action-badge {
-  transform: translateX(3px);
+  background: var(--accent-primary);
+  color: #ffffff;
+  border-color: var(--accent-primary);
+  transform: translateX(4px);
+  box-shadow: var(--shadow-sm);
+}
+
+[data-theme="dark"] .contact-channel-card:hover .contact-action-badge {
+  color: #121110;
 }
 
 .contact-footer-note {
